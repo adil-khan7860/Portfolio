@@ -1,0 +1,21 @@
+title: Adil Khan
+description: Cybersecurity enthusiast focused on penetration testing, web application security, CTF challenges, and practical security research.
+author: Adil Khan
+
+url: "https://adil-khan7860.github.io"
+baseurl: "/adil-khan-portfolio"
+
+markdown: kramdown
+highlighter: rouge
+
+permalink: /:categories/:title/
+
+plugins:
+  - jekyll-feed
+  - jekyll-seo-tag
+
+exclude:
+  - Gemfile
+  - Gemfile.lock
+  - README.md
+  - vendor

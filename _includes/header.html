@@ -1,0 +1,17 @@
+<header class="site-header">
+    <div class="nav-container">
+
+        <a href="{{ '/' | relative_url }}" class="logo">
+            <span class="terminal-symbol" aria-hidden="true">&gt;</span>
+            Adil Khan
+        </a>
+
+        <nav aria-label="Main">
+            <a href="{{ '/' | relative_url }}"{% if page.url == '/' %} aria-current="page"{% endif %}>Home</a>
+            <a href="{{ '/about/' | relative_url }}"{% if page.url == '/about/' %} aria-current="page"{% endif %}>About</a>
+            <a href="{{ '/projects/' | relative_url }}"{% if page.url == '/projects/' %} aria-current="page"{% endif %}>Projects</a>
+	    <a href="https://adil-khan7860.github.io/The-Security-Journal/">The Security Journal</a>
+        </nav>
+
+    </div>
+</header>
