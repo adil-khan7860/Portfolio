@@ -3,7 +3,7 @@ description: Cybersecurity enthusiast focused on penetration testing, web applic
 author: Adil Khan
 
 url: "https://adil-khan7860.github.io"
-baseurl: "/adil-khan-portfolio"
+baseurl: "/Portfolio"
 
 markdown: kramdown
 highlighter: rouge
